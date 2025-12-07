@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Anniversary Baby</title>
+<style>
+    body {
+        margin: 0;
+        overflow: hidden;
+        background: linear-gradient(#87CEEB, #E0F6FF);
+        font-family: "Poppins", sans-serif;
+    }
+
+    /* Ground */
+    .ground {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 180px;
+        background: #7ac457;
+    }
+
+    /* Flower */
+    .flower {
+        position: absolute;
+        bottom: 150px;
+        left: 50%;
+        transform: translateX(-50%);
+        animation: float 3s ease-in-out infinite alternate;
+        font-size: 80px;
+    }
+
+    @keyframes float {
+        from { transform: translateX(-50%) translateY(0); }
+        to { transform: translateX(-50%) translateY(-20px); }
+    }
+
+    /* Clouds */
+    .cloud {
+        position: absolute;
+        top: 50px;
+        opacity: 0.8;
+        animation: moveClouds 20s linear infinite;
+    }
+
+    @keyframes moveClouds {
+        from { left: -200px; }
+        to { left: 110%; }
+    }
+
+    /* Message */
+    .message {
+        position: absolute;
+        top: 55%;
+        width: 100%;
+        text-align: center;
+        font-size: 40px;
+        font-weight: 600;
+        color: #333;
+        animation: fadeIn 3s ease forwards;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<!-- Clouds -->
+<div class="cloud" style="left:10%; animation-delay:0s; font-size:60px;">☁️</div>
+<div class="cloud" style="left:40%; animation-delay:5s; font-size:70px;">☁️</div>
+<div class="cloud" style="left:70%; animation-delay:2s; font-size:55px;">☁️</div>
+
+<!-- Flower -->
+<div class="flower">🌸</div>
+
+<!-- Message -->
+<div class="message">Happy Anniversary Baby</div>
+
+<!-- Ground -->
+<div class="ground"></div>
+
+</body>
+</html>
